@@ -15,7 +15,7 @@ cask "glance" do
   end
 
   auto_updates false
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "glance.app", target: "Glance.app"
 
